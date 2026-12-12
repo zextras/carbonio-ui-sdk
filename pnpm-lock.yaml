@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@babel/core':
-        specifier: 7.29.6
-        version: 7.29.6
+        specifier: 8.1.7
+        version: 8.1.7
       '@svgr/webpack':
         specifier: 5.5.0
         version: 5.5.0
       babel-loader:
         specifier: 9.2.1
-        version: 9.2.1(@babel/core@7.29.6)(webpack@5.108.3(postcss@8.5.10))
+        version: 9.2.1(@babel/core@8.1.7)(webpack@5.108.3(postcss@8.5.10))
       circular-dependency-plugin:
         specifier: 5.2.2
         version: 5.2.2(webpack@5.108.3(postcss@8.5.10))
@@ -118,17 +118,33 @@ packages:
     resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/code-frame@8.1.5':
+    resolution: {integrity: sha512-17l1zOyhEd2QopJWkvr3vhg0r5ocqchm3vGfSYx2ehswZe3TWPwggvv/5YymwNWi5ZXwq/9R/PisbCtQDY9v+A==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/compat-data@7.29.17':
     resolution: {integrity: sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/compat-data@8.1.7':
+    resolution: {integrity: sha512-gOxeOLcQCvKeFPhzN1Z4prY+x5nHSCOPEj5Qs7VgL5LwVum2EMzh0C+cgNM02LHhSaJFIQu69LcHwF0cQqKixQ==}
+    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/core@7.29.6':
     resolution: {integrity: sha512-QdxmAo/ikZqqRGA8s43ww8lcql6naWRvEz0FFrl6MIlc7Gi6TroXnSdWa5U/kq6fzcpqpHesicQxFZIieZbyIA==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/core@8.1.7':
+    resolution: {integrity: sha512-H8ZCZ7iq4Gh+CMe14cf2MiA3njhQ+ko5L8fKphEsIsdAsCtM1wpaujpdWMOEcLvkzNaeDM7XTmpVR9n6eBTDAw==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/generator@7.29.17':
     resolution: {integrity: sha512-xjNUVINWex7s4U0vESYwa8ChCBnmvhCQ6nkAdnhM8WYPlhXvU9D9fPurOSYQLV4FwcNXacDkN/MWIPNHsTI2OA==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/generator@8.1.7':
+    resolution: {integrity: sha512-BGGMnGRsBUHcsM4Eewvp+h91frMJed7e4naevi08i1DjhvsNbd3HYE/cOYxbk5IJn+cb678CSdoUXzwZaeEPCA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-annotate-as-pure@7.29.17':
     resolution: {integrity: sha512-fvR+p3NNtZADSaekH7R5hVcv8uv0kDCXWlro7XVlH867QOLHs+u1e6NVcmCX7TUJNL9nqIVwNcz0Um3Glo0niQ==}
@@ -137,6 +153,10 @@ packages:
   '@babel/helper-compilation-targets@7.29.17':
     resolution: {integrity: sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/helper-compilation-targets@8.1.5':
+    resolution: {integrity: sha512-9Sf3WnKz3YU9FsVQX8Xh/djO6pRRS4uUVPsLfm2npMlHIPxweMsXcZmMspkaLmwsA6edrHw4WmmOKQawgjc8mA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-create-class-features-plugin@7.29.17':
     resolution: {integrity: sha512-wN402n5bTKhdw+DY0VgE+RU7evPzrLgiFpW10yo0Zo24cuPLGmgPVSWojfcAlXs8FkztWde8q+8poku1zACEnw==}
@@ -158,6 +178,10 @@ packages:
   '@babel/helper-globals@7.29.17':
     resolution: {integrity: sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/helper-globals@8.1.7':
+    resolution: {integrity: sha512-2JrqTL6rVuypSl7S124PRHaqZd1oKcwpoK+jCC27YSE0ecHLKL1SV/ZkqXj3nEAK3VoH411VwHfrFL17ynzm5Q==}
+    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-member-expression-to-functions@7.29.17':
     resolution: {integrity: sha512-/mTo42pDFDxzfYCCL24qxlMPKHcz47iUXr9GfhbV/CHnFkOaAFObtsJQ2y3G3e2qP3eRrvlQ29QqBfVllOhonQ==}
@@ -201,13 +225,25 @@ packages:
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/helper-string-parser@8.1.5':
+    resolution: {integrity: sha512-Bum324sUteUXxK0d5sAEyeuXxevfBamn+SmZL6PCD9dn7qq7kjItMBIPl4Eh2lrg/Geuzncz/VSb4gAh5EmDVA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/helper-validator-identifier@7.29.17':
     resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/helper-validator-identifier@8.1.5':
+    resolution: {integrity: sha512-NRlPW1cWEuh3BRjDsro0vFFjKyqRKP4Xkan1CDcYu5igr4mXgnQ3xjWRTBl7gXyEX3UUvZl1MBbPPdqsTvPflg==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/helper-validator-option@7.29.17':
     resolution: {integrity: sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-option@8.1.5':
+    resolution: {integrity: sha512-56nVERcpvmUXKOZTalX2CY2AC1/TXGAzXOsvheWYbxOXOJQHHk3SaB5ONz/DNDt/dLeJ/eXhLPn8L3pvCKJA4A==}
+    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-wrap-function@7.29.17':
     resolution: {integrity: sha512-2kpH7/YkL1aHQKBOKRN5gdSkUQmvVbXl0ZIx6q5vTn2Xn6iifvZDAFJyvPfvNSiYBJQN0lMV9yn4ZVGaGqNdYw==}
@@ -217,9 +253,18 @@ packages:
     resolution: {integrity: sha512-Q7LRJjIiFAiOtfkVBzXe4op1tQ8dXYsRsdojKzLfERndnXcmyyn9RZIBlSJzFo0O3CouXV3Tvb8AGolaDr1M7A==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/helpers@8.1.7':
+    resolution: {integrity: sha512-WSnQkvkKU8K/SciO987DPknKrtugHtQUr3MW//OwVrETSetqyGpi2phl+R4Urtawha9gjYhF3bRANdGm1ayOEQ==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/parser@7.29.17':
     resolution: {integrity: sha512-I+0olVqWMm9bimQJc/5B3jn1nivNDXtnMtDVs07XdHzZLcWa2N/mlCTPmAsQg95QcKoXSuFD2Yz4fwdtoyk7DQ==}
     engines: {node: '>=6.0.0'}
+    hasBin: true
+
+  '@babel/parser@8.1.7':
+    resolution: {integrity: sha512-IeoTsDpexObyay4A7bgKja/7NjfJ1rJiDylxwudtKuNwDB9LTjZfe+KCzqIGVL4hIr6QGAdpPWtiJwZdaivP/Q==}
+    engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
   '@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17':
@@ -645,13 +690,25 @@ packages:
     resolution: {integrity: sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/template@8.1.5':
+    resolution: {integrity: sha512-TQ93WXLEzq68PqHYWlw/vvB73czGWcwWM0zTwvojSrXcf08hMormBOzGWeYAUt0d1RhzususbwCmF9WAynnPdQ==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/traverse@7.29.17':
     resolution: {integrity: sha512-q+CnfQcmNfDdOUARkt9FWtdR0HPOCcyQBj1Z7l2SOpFIfUB/XI3dXS0B5UOlZWwQCun80xVhgcv4ip6w128u9g==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/traverse@8.1.7':
+    resolution: {integrity: sha512-JJGX5jD+gImwx9/CeeWQ2xwiGBF+axs6uSsQOxuLuyYJx+v+zo33f6biDfnaSU5wpegcp8j2bIL2Cmw9LX2FXQ==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+
   '@babel/types@7.29.17':
     resolution: {integrity: sha512-kzo3lZUbI0gARA4QvhmOTH/aws2SrZ880ECQRIjPPSrdfBM0bZCkj1U7UN2fB0GNeXayqCiLVXa2+1jAhn377Q==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/types@8.1.6':
+    resolution: {integrity: sha512-lEAb30uuZWs3Ws32qKeh6nWBFz5j9z+Ek8U64bNGkK1VDfd262tjPEFd6c11N9nHFvFGEnAEDTgYcM5VV+AQdA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -705,6 +762,9 @@ packages:
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
+
+  '@jridgewell/gen-mapping@0.4.0-beta.0':
+    resolution: {integrity: sha512-JdGNkbE4GlNPYQhM0L95fBQr7ctLZJ276QXQLTad4t1oSdnnCI3fDq9DW3BqYAWv8Wc3+HS+4Gsii1oPMCfz1w==}
 
   '@jridgewell/remapping@2.3.5':
     resolution: {integrity: sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==}
@@ -1111,6 +1171,9 @@ packages:
   '@types/connect@3.4.38':
     resolution: {integrity: sha512-K6uROf1LD88uDQqJCktA4yzL1YYAK6NgfsI0v/mTgyPKWsX1CnJ0XPSDhViejru1GcRkLWb8RlzFYJRqGUbaug==}
 
+  '@types/convert-source-map@2.0.3':
+    resolution: {integrity: sha512-ag0BfJLZf6CQz8VIuRIEYQ5Ggwk/82uvTQf27RcpyDNbY0Vw49LIPqAxk5tqYfrCs9xDaIMvl4aj7ZopnYL8bA==}
+
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
@@ -1120,6 +1183,9 @@ packages:
   '@types/express@4.17.25':
     resolution: {integrity: sha512-dVd04UKsfpINUnK0yBoYHDF3xu7xVH4BuDotC/xGuycx4CgbP48X/KF/586bcObxT0HENHXEU8Nqtu6NR+eKhw==}
 
+  '@types/gensync@1.0.5':
+    resolution: {integrity: sha512-MbsRCT7mTikHwKZ0X+LVUTLRrZZRLipTuXEO9qOYO+zmjMVk81axyClMROf6uoPD9MRVu46bx8zoR0Ad9q3NAg==}
+
   '@types/html-minifier-terser@6.1.0':
     resolution: {integrity: sha512-oh/6byDPnL1zeNXFrDXFLyZjkr1MsBG667IM792caf1L2UPOOMf65NFzjUH/ltyfwjAGfs1rsX1eftK0jC/KIg==}
 
@@ -1128,6 +1194,9 @@ packages:
 
   '@types/http-proxy@1.17.17':
     resolution: {integrity: sha512-ED6LB+Z1AVylNTu7hdzuBqOgMnvG/ld6wGCG8wFnAzKX5uyW2K3WD52v0gnLCTK/VLpXtKckgWuyScYK6cSPaw==}
+
+  '@types/jsesc@3.0.3':
+    resolution: {integrity: sha512-YZZ9ZOAiiSVC6KApWd/fTCDTdTOOMiRU4Lq3/VSmXNPse8IvCVOn5kYRRLu900Ub1lTPurVZFI5unEqLDJR7wg==}
 
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
@@ -2420,6 +2489,10 @@ packages:
     resolution: {integrity: sha512-/kyM18EfinwXZbno9FyUGeFh87KC8HRQBQGildHZbEuRyWFOmv1U10o9BBp8XVZDVNNuQKyIGIu5ZYAAXJ0V2Q==}
     engines: {node: '>= 4'}
 
+  empathic@2.1.0:
+    resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
+    engines: {node: '>=14'}
+
   encodeurl@2.0.3:
     resolution: {integrity: sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==}
     engines: {node: '>= 0.8'}
@@ -2840,6 +2913,10 @@ packages:
 
   flatted@3.6.1:
     resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
+
+  flru@1.0.2:
+    resolution: {integrity: sha512-kWyh8ADvHBFz6ua5xYOPnUroZTT/bwWfrCeL0Wj1dzG4/YOmOcfJ99W8dOVyyynJN35rZ9aCOtHChqQovV7yog==}
+    engines: {node: '>=6'}
 
   follow-redirects@1.16.3:
     resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
@@ -3444,6 +3521,9 @@ packages:
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
+
+  js-tokens@10.0.2:
+    resolution: {integrity: sha512-DXL98F5NsFBwDz7kcb4UUlrg9ePDgBCPjK4inUYi5gahxsTrKNW8Oh6F3WAuh7hntbP41EL/DkUYccRsDfLQLQ==}
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -4050,6 +4130,10 @@ packages:
 
   obuf@1.1.2:
     resolution: {integrity: sha512-PX1wu0AmAdPqOL1mWhqmlOd8kOIZQwGZw6rh7uby9fTc5lhaOWFLX3I6R1hrF9k3zUY40e6igsLGkDXK92LJNg==}
+
+  obug@3.0.0:
+    resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
+    engines: {node: '>=12.20.0'}
 
   on-finished@2.4.2:
     resolution: {integrity: sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==}
@@ -5217,6 +5301,10 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
+  verkit@0.5.0:
+    resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
+    engines: {node: '>=18.12.0'}
+
   vue-eslint-parser@9.4.3:
     resolution: {integrity: sha512-2rYRLWlIpaiN8xbPiDyXZXRgLGOtWxERV7ND5fFAv5qo1D2N9Fu9MNajBNc6o13lZ+24DAWCkQCvj4klgmcITg==}
     engines: {node: ^14.17.0 || >=16.0.0}
@@ -5411,7 +5499,14 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
+  '@babel/code-frame@8.1.5':
+    dependencies:
+      '@babel/helper-validator-identifier': 8.1.5
+      js-tokens: 10.0.2
+
   '@babel/compat-data@7.29.17': {}
+
+  '@babel/compat-data@8.1.7': {}
 
   '@babel/core@7.29.6':
     dependencies:
@@ -5433,12 +5528,41 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/core@8.1.7':
+    dependencies:
+      '@babel/code-frame': 8.1.5
+      '@babel/generator': 8.1.7
+      '@babel/helper-compilation-targets': 8.1.5
+      '@babel/helpers': 8.1.7
+      '@babel/parser': 8.1.7
+      '@babel/template': 8.1.5
+      '@babel/traverse': 8.1.7
+      '@babel/types': 8.1.6
+      '@types/convert-source-map': 2.0.3
+      '@types/gensync': 1.0.5
+      convert-source-map: 2.0.0
+      empathic: 2.1.0
+      gensync: 1.0.0-beta.2
+      import-meta-resolve: 4.2.0
+      json5: 2.2.3
+      obug: 3.0.0
+      verkit: 0.5.0
+
   '@babel/generator@7.29.17':
     dependencies:
       '@babel/parser': 7.29.17
       '@babel/types': 7.29.17
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
+      jsesc: 3.1.0
+
+  '@babel/generator@8.1.7':
+    dependencies:
+      '@babel/parser': 8.1.7
+      '@babel/types': 8.1.6
+      '@jridgewell/gen-mapping': 0.4.0-beta.0
+      '@jridgewell/trace-mapping': 0.3.31
+      '@types/jsesc': 3.0.3
       jsesc: 3.1.0
 
   '@babel/helper-annotate-as-pure@7.29.17':
@@ -5452,6 +5576,14 @@ snapshots:
       browserslist: 4.29.6
       lru-cache: 5.1.1
       semver: 6.3.2
+
+  '@babel/helper-compilation-targets@8.1.5':
+    dependencies:
+      '@babel/compat-data': 8.1.7
+      '@babel/helper-validator-option': 8.1.5
+      browserslist: 4.29.6
+      flru: 1.0.2
+      verkit: 0.5.0
 
   '@babel/helper-create-class-features-plugin@7.29.17(@babel/core@7.29.6)':
     dependencies:
@@ -5485,6 +5617,8 @@ snapshots:
       - supports-color
 
   '@babel/helper-globals@7.29.17': {}
+
+  '@babel/helper-globals@8.1.7': {}
 
   '@babel/helper-member-expression-to-functions@7.29.17':
     dependencies:
@@ -5543,9 +5677,15 @@ snapshots:
 
   '@babel/helper-string-parser@7.29.17': {}
 
+  '@babel/helper-string-parser@8.1.5': {}
+
   '@babel/helper-validator-identifier@7.29.17': {}
 
+  '@babel/helper-validator-identifier@8.1.5': {}
+
   '@babel/helper-validator-option@7.29.17': {}
+
+  '@babel/helper-validator-option@8.1.5': {}
 
   '@babel/helper-wrap-function@7.29.17':
     dependencies:
@@ -5560,9 +5700,18 @@ snapshots:
       '@babel/template': 7.29.17
       '@babel/types': 7.29.17
 
+  '@babel/helpers@8.1.7':
+    dependencies:
+      '@babel/template': 8.1.5
+      '@babel/types': 8.1.6
+
   '@babel/parser@7.29.17':
     dependencies:
       '@babel/types': 7.29.17
+
+  '@babel/parser@8.1.7':
+    dependencies:
+      '@babel/types': 8.1.6
 
   '@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17(@babel/core@7.29.6)':
     dependencies:
@@ -6104,6 +6253,12 @@ snapshots:
       '@babel/parser': 7.29.17
       '@babel/types': 7.29.17
 
+  '@babel/template@8.1.5':
+    dependencies:
+      '@babel/code-frame': 8.1.5
+      '@babel/parser': 8.1.7
+      '@babel/types': 8.1.6
+
   '@babel/traverse@7.29.17':
     dependencies:
       '@babel/code-frame': 7.29.17
@@ -6116,10 +6271,25 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/traverse@8.1.7':
+    dependencies:
+      '@babel/code-frame': 8.1.5
+      '@babel/generator': 8.1.7
+      '@babel/helper-globals': 8.1.7
+      '@babel/parser': 8.1.7
+      '@babel/template': 8.1.5
+      '@babel/types': 8.1.6
+      obug: 3.0.0
+
   '@babel/types@7.29.17':
     dependencies:
       '@babel/helper-string-parser': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
+
+  '@babel/types@8.1.6':
+    dependencies:
+      '@babel/helper-string-parser': 8.1.5
+      '@babel/helper-validator-identifier': 8.1.5
 
   '@colors/colors@1.5.0':
     optional: true
@@ -6170,6 +6340,11 @@ snapshots:
       '@sinclair/typebox': 0.27.12
 
   '@jridgewell/gen-mapping@0.3.13':
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+      '@jridgewell/trace-mapping': 0.3.31
+
+  '@jridgewell/gen-mapping@0.4.0-beta.0':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
       '@jridgewell/trace-mapping': 0.3.31
@@ -6710,6 +6885,8 @@ snapshots:
     dependencies:
       '@types/node': 22.15.30
 
+  '@types/convert-source-map@2.0.3': {}
+
   '@types/estree@1.0.11': {}
 
   '@types/express-serve-static-core@4.19.9':
@@ -6726,6 +6903,8 @@ snapshots:
       '@types/qs': 6.15.1
       '@types/serve-static': 1.15.10
 
+  '@types/gensync@1.0.5': {}
+
   '@types/html-minifier-terser@6.1.0': {}
 
   '@types/http-errors@2.0.5': {}
@@ -6733,6 +6912,8 @@ snapshots:
   '@types/http-proxy@1.17.17':
     dependencies:
       '@types/node': 22.15.30
+
+  '@types/jsesc@3.0.3': {}
 
   '@types/json-schema@7.0.15': {}
 
@@ -7400,9 +7581,9 @@ snapshots:
 
   b4a@1.9.1: {}
 
-  babel-loader@9.2.1(@babel/core@7.29.6)(webpack@5.108.3(postcss@8.5.10)):
+  babel-loader@9.2.1(@babel/core@8.1.7)(webpack@5.108.3(postcss@8.5.10)):
     dependencies:
-      '@babel/core': 7.29.6
+      '@babel/core': 8.1.7
       find-cache-dir: 4.0.0
       schema-utils: 4.8.6(webpack@5.108.3(postcss@8.5.10))
       webpack: 5.108.3(postcss@8.5.10)
@@ -8166,6 +8347,8 @@ snapshots:
 
   emojis-list@3.0.0: {}
 
+  empathic@2.1.0: {}
+
   encodeurl@2.0.3: {}
 
   enhanced-resolve@5.27.2:
@@ -8757,6 +8940,8 @@ snapshots:
       rimraf: 3.0.2
 
   flatted@3.6.1: {}
+
+  flru@1.0.2: {}
 
   follow-redirects@1.16.3: {}
 
@@ -9363,6 +9548,8 @@ snapshots:
 
   jiti@2.7.0: {}
 
+  js-tokens@10.0.2: {}
+
   js-tokens@4.0.0: {}
 
   js-yaml@3.15.3:
@@ -9851,6 +10038,8 @@ snapshots:
       es-object-atoms: 1.1.2
 
   obuf@1.1.2: {}
+
+  obug@3.0.0: {}
 
   on-finished@2.4.2:
     dependencies:
@@ -11151,6 +11340,8 @@ snapshots:
       spdx-expression-parse: 3.0.1
 
   vary@1.1.2: {}
+
+  verkit@0.5.0: {}
 
   vue-eslint-parser@9.4.3(eslint@8.57.1):
     dependencies:
