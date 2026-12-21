@@ -13,7 +13,7 @@
     "build:scripts": "rm -rf dist && tsc -p tsconfig.json && mkdir -p dist/configs && cp scripts/configs/*.template scripts/configs/yap.json dist/configs/ && chmod +x dist/index.js",
     "type-check": "tsc --noEmit",
     "lint": "eslint --ext .ts --resolve-plugins-relative-to node_modules/@zextras/carbonio-ui-configs scripts",
-    "test": "echo 'carbonio-ui-sdk has no test suite yet - nothing to run'",
+    "test": "vitest run",
     "bump-version": "semantic-release",
     "prepare": "pnpm run build:scripts",
     "prepack": "pnpm run build:scripts",
@@ -76,6 +76,7 @@
     "semantic-release": "24.2.9",
     "sonarqube-scanner": "5.1.0",
     "standard-version": "9.5.0",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
   }
 }
