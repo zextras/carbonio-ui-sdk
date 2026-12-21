@@ -4,11 +4,20 @@
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 
-import { describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { assertReleaseVersion, readReleaseTags, resolveVersion, versionOfTag } from './version';
 
 const packageName = 'carbonio-tasks-ui';
+
+// Jenkins sets TAG_NAME on the build of a tag, and the functions read it by default
+beforeEach((): void => {
+	vi.stubEnv('TAG_NAME', undefined);
+});
+
+afterEach((): void => {
+	vi.unstubAllEnvs();
+});
 
 describe('versionOfTag', () => {
 	it('should read the version of a vX.Y.Z tag', () => {
