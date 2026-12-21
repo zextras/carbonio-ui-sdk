@@ -54,6 +54,26 @@ Run your app in watch mode, proxying against a Carbonio instance
 sdk watch -h <HOST_NAME>
 ```
 
+<h2>Package version</h2>
+
+The version written in `component.json` and in the `PKGBUILD` is the one `package.json` declares.
+
+A repository that releases without a release commit declares the placeholder `0.0.0`: the version
+then comes from the release tags of the repository, which are read from git only in this case:
+
+- on a commit with a release tag, the version of that tag; when there are several, the one that
+  triggered the CI build (`TAG_NAME`) is used;
+- on any other commit, the latest release among its ancestors;
+- without release tags, `0.0.0`.
+
+A release tag is `vX.Y.Z` or, in a repository that releases several packages,
+`<carbonio.name>-vX.Y.Z`. Tags with a suffix after the three numbers, such as `v1.2.3-rc.1`, are
+not release tags: the version is never taken from them.
+
+`sdk build` fails if `TAG_NAME` names a release of the package but the version to build is
+another one: `package.json` declares a different version, or it declares the placeholder and git
+does not report that tag on the checked-out commit.
+
 <h2>Contributing</h2>
 
 All contributions are accepted! Please refer to the CONTRIBUTING file, if

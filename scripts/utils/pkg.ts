@@ -7,6 +7,8 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
+import { resolveVersion } from './version';
+
 export type CarbonioPkg = {
 	name: string;
 	version: string;
@@ -24,6 +26,12 @@ export type CarbonioPkg = {
 	};
 };
 
-export const pkg = JSON.parse(
+const declaredPkg = JSON.parse(
 	readFileSync(path.resolve(process.cwd(), 'package.json'), 'utf-8')
 ) as CarbonioPkg;
+
+// A package.json that declares the placeholder version takes the version from the release tags
+export const pkg: CarbonioPkg = {
+	...declaredPkg,
+	version: resolveVersion(declaredPkg.version, declaredPkg.carbonio?.name)
+};
